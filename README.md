@@ -1,6 +1,6 @@
 # 🌍 SeismoPy: Türkiye Deprem Verisi Üzerine İstatistiksel & ML Analiz Kütüphanesi
 
-[![CI / Pytest & Coverage](https://github.com/USERNAME/SeismoPy/actions/workflows/tests.yml/badge.svg)](https://github.com/USERNAME/SeismoPy/actions)
+[![CI / Pytest & Coverage](https://github.com/keremsert54/SeismoPy/actions/workflows/tests.yml/badge.svg)](https://github.com/keremsert54/SeismoPy/actions)
 ![Python Version](https://img.shields.io/badge/python-3.11-blue.svg)
 ![Pytest](https://img.shields.io/badge/pytest-9.1.1-green.svg)
 ![License](https://img.shields.io/badge/license-MIT-orange.svg)
