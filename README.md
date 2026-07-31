@@ -130,9 +130,8 @@ source venv/bin/activate
 # 3. Bağımlılıkları yükleyin
 pip install -r requirements.txt
 
-📄 Lisans
-Bu proje MIT Lisansı altında lisanslanmıştır.
-
-
 # 4. Testleri çalıştırın
 pytest
+
+📄 Lisans
+Bu proje MIT Lisansı altında lisanslanmıştır.
