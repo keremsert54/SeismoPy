@@ -1,4 +1,4 @@
-# 🌍 SeismoPy: Türkiye Deprem Verisi Üzerine İstatistiksel & ML Analiz Kütüphanesi
+# 🌍 SeismoPy: Sismik Veri Analizi ve Makine Öğrenmesi İçin Test Odaklı (TDD) Python Kütüphanesi
 
 [![CI / Pytest & Coverage](https://github.com/keremsert54/SeismoPy/actions/workflows/tests.yml/badge.svg)](https://github.com/keremsert54/SeismoPy/actions)
 ![Python Version](https://img.shields.io/badge/python-3.11-blue.svg)
