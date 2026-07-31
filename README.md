@@ -94,6 +94,9 @@ venv\Scripts\activate
 # macOS/Linux:
 source venv/bin/activate
 
+📄 Lisans
+Bu proje MIT Lisansı altında lisanslanmıştır.
+
 # 3. Bağımlılıkları yükleyin
 pip install -r requirements.txt
 
