@@ -4,5 +4,6 @@ matplotlib
 seaborn
 requests
 jupyter
-pytest
 scikit-learn
+pytest
+pytest-cov
