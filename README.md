@@ -17,7 +17,7 @@ Deprem analizi çalışmalarında ham verinin düzensizliği, eksik ölçümler 
 
 **SeismoPy**; AFAD ve Kandilli Rasathanesi gibi resmi sismik veri kaynaklarından çekilen verilerin işlenmesi, zaman serisi mantığına uygun özellik mühendisliği adımlarının otomatize edilmesi ve test odaklı (**TDD**) bir mimariyle analiz edilmesini amaçlar.
 
-### Proje Neleri Kapsar?
+
 ## 📌 Proje Kapsamı (Project Scope)
 
 Bu proje; Türkiye ve yakın çevresindeki sismik verileri otomatik olarak toplayan, temizleyen, gelişmiş öznitelik mühendisliği yöntemleriyle zenginleştiren, **makine öğrenmesi (Machine Learning) modelleri** ile deprem parametrelerini tahminleyen, **SHAP analizi** ile model kararlarını açıklanabilir kılan ve tüm bu süreçleri **Test Odaklı Geliştirme (TDD)** prensipleriyle doğrulayan uçtan uca bir **sismik veri hattı ve modüler araştırma kütüphanesidir**.
@@ -65,10 +65,9 @@ Toplanan sismik parametreler (konum, derinlik, zaman vb.) üzerinden kestirim ya
 | **Dil & Ortam** | Python 3.11+, Jupyter Notebook |
 | **Veri Kaynağı** | AFAD API (`deprem.afad.gov.tr`), Kandilli Arşivleri |
 | **Veri İşleme & Analiz** | Pandas, NumPy, SciPy (İstatistiksel modelleme) |
-| **Makine Öğrenmesi** | scikit-learn (Random Forest, Gradient Boosting, Ridge Regression) |
+| **Makine Öğrenmesi & XAI** | scikit-learn (Random Forest, Gradient Boosting, Ridge), **SHAP** |
 | **Test & Kalite (QA)** | Pytest 9.1+, Pytest-Cov (Coverage takibi) |
 | **CI/CD** | GitHub Actions (`ubuntu-latest`) |
-
 ---
 
 ## 📌 Proje Mimarisi & Dizin Yapısı
@@ -128,11 +127,12 @@ venv\Scripts\activate
 # macOS/Linux:
 source venv/bin/activate
 
+# 3. Bağımlılıkları yükleyin
+pip install -r requirements.txt
+
 📄 Lisans
 Bu proje MIT Lisansı altında lisanslanmıştır.
 
-# 3. Bağımlılıkları yükleyin
-pip install -r requirements.txt
 
 # 4. Testleri çalıştırın
 pytest
