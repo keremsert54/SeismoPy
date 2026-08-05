@@ -1,4 +1,4 @@
-# 🌍 SeismoPy: Seismic Data Analysis & Machine Learning Library (TDD)
+# 🌍 SeismoPy: Seismic Data Processing & Machine Learning Pipeline (TDD)
 
 [![CI / Pytest & Coverage](https://github.com/keremsert54/SeismoPy/actions/workflows/tests.yml/badge.svg)](https://github.com/keremsert54/SeismoPy/actions)
 ![Python Version](https://img.shields.io/badge/python-3.11-blue.svg)
