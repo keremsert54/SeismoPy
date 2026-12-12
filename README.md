@@ -1,4 +1,4 @@
-# 🌍 SeismoPy
+# SeismoPy
 
 **A test-driven, leakage-safe machine learning pipeline for Turkish seismic catalog data.**
 
